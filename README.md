@@ -24,3 +24,7 @@ Avec Node.js 24 ou plus récent, lancez ces commandes dans le dossier du projet,
 npm ci
 npm run dev
 ```
+
+## Licence
+
+FairShare est distribué sous [licence MIT](LICENSE).
