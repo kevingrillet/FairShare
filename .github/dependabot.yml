@@ -1,0 +1,16 @@
+version: 2
+updates:
+  # Dépendances npm (React, Vite, outillage…)
+  - package-ecosystem: 'npm'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
+    # typescript-eslint fixe la version maximale de TypeScript prise en charge.
+    ignore:
+      - dependency-name: 'typescript'
+        update-types: ['version-update:semver-major']
+  # Actions GitHub utilisées par les workflows
+  - package-ecosystem: 'github-actions'
+    directory: '/'
+    schedule:
+      interval: 'weekly'

@@ -1,0 +1,226 @@
+:root[data-theme='default']:not(.dark) {
+  --color-canvas: #f7f8f2;
+  --color-fg: #153d37;
+  --color-accent: #086b57;
+  --color-accent-strong: #07634e;
+  --color-accent-hover: #085543;
+  --color-line: #d8e2dc;
+  --color-fg-muted: #526b64;
+  --color-accent-soft: #ddf0e5;
+}
+.fair {
+  min-height: 100vh;
+  background: var(--color-canvas);
+  overflow-wrap: anywhere;
+}
+.fair header,
+.fair main {
+  width: min(1120px, 92%);
+  margin: auto;
+}
+.fair header {
+  padding: 24px 0;
+  border-bottom: 1px solid var(--color-line);
+  flex-wrap: wrap;
+}
+.fair strong {
+  font-size: 25px;
+  letter-spacing: -1px;
+}
+.fair main {
+  padding: clamp(32px, 7vh, 92px) 0;
+}
+.row {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+}
+.wrap,
+.line {
+  flex-wrap: wrap;
+}
+.landing,
+.dashboard {
+  display: grid;
+  grid-template-columns: 1.2fr 1fr;
+  gap: 7%;
+  align-items: center;
+}
+.dashboard {
+  align-items: start;
+  gap: 24px;
+  margin: 32px 0;
+}
+.fair h1,
+.fair h2 {
+  font-weight: 750;
+  letter-spacing: -0.04em;
+  line-height: 1.12;
+}
+.fair h1 {
+  font-size: 36px;
+}
+.landing h1 {
+  font-size: clamp(36px, 4.7vw, 65px);
+}
+.fair em {
+  font-family: Georgia, serif;
+  color: var(--color-accent-strong);
+}
+.fair h2 {
+  font-size: 26px;
+}
+.fair p,
+.fair small,
+.fair footer {
+  color: var(--color-fg-muted);
+  display: block;
+}
+.landing p {
+  margin: 20px 0;
+  font-size: 18px;
+  max-width: 415px;
+}
+.scene {
+  width: 100%;
+}
+.panel {
+  padding: clamp(20px, 3vw, 38px);
+  border: 1px solid var(--color-line);
+  border-radius: 24px;
+  background: var(--color-surface);
+  box-shadow: 0 12px 40px color-mix(in srgb, var(--color-fg) 6%, transparent);
+  min-width: 0;
+}
+.stack {
+  display: grid;
+  gap: 21px;
+  grid-template-columns: minmax(0, 1fr);
+}
+.fair form,
+.fair button {
+  font-size: 15px;
+  font-weight: 600;
+}
+.fair form :is(input:not([type='checkbox']), select) {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid var(--color-line);
+  background: var(--color-input);
+  border-radius: 10px;
+  font-weight: 400;
+  font-size: 16px;
+  min-width: 0;
+}
+.fair label > input:not([type='checkbox']),
+.fair form select,
+.person {
+  margin-top: 8px;
+}
+.avatar {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  background: var(--color-accent-soft);
+  color: var(--color-accent-strong);
+}
+.fair button {
+  cursor: pointer;
+}
+.primary {
+  padding: 14px 20px;
+  background: var(--color-accent);
+  color: var(--color-accent-fg);
+  border-radius: 12px;
+}
+.primary:hover {
+  background: var(--color-accent-hover);
+}
+.link {
+  color: var(--color-accent-strong);
+}
+.link:hover {
+  text-decoration: underline;
+}
+.line {
+  border-top: 1px solid var(--color-line);
+  padding-top: 16px;
+}
+.line div {
+  flex: 1;
+  min-width: 120px;
+}
+.fair dialog {
+  margin: auto;
+  width: min(460px, 94%);
+  border-radius: 24px;
+  background: var(--color-canvas);
+  color: inherit;
+}
+.fair dialog::backdrop {
+  background: color-mix(in srgb, var(--color-fg) 34%, transparent);
+  backdrop-filter: blur(4px);
+}
+.fair footer {
+  text-align: center;
+  font-size: 14px;
+  margin-top: 38px;
+}
+@media (max-width: 800px) {
+  .landing,
+  .dashboard {
+    grid-template-columns: 100%;
+    gap: 24px;
+  }
+  .landing {
+    max-width: 500px;
+    margin: auto;
+  }
+  .scene {
+    display: none;
+  }
+  .landing p {
+    margin-bottom: 0;
+    font-size: 16px;
+  }
+  .fair header {
+    padding: 14px 0;
+  }
+  .fair header .row {
+    gap: 5px;
+  }
+  .fair strong {
+    font-size: 21px;
+  }
+}
+.settlement {
+  margin: 10px 0;
+  padding: 12px 14px;
+  background: var(--color-subtle);
+  border-radius: var(--radius-control);
+  font-size: 14px;
+  line-height: 1.45;
+}
+.settlement summary {
+  cursor: pointer;
+  color: var(--color-accent-strong);
+  font-weight: 650;
+}
+.settlement h3,
+.settlement p {
+  margin: 12px 0 6px;
+}
+.settlement h3 {
+  font-weight: 700;
+}
+.settlement .row {
+  padding: 6px 0;
+}
+.settlement .row b:last-child {
+  white-space: nowrap;
+  font-variant-numeric: tabular-nums;
+}
