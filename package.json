@@ -59,7 +59,7 @@
     "jsdom": "^30.0.1",
     "postcss": "^8.5.26",
     "prettier": "^3.9.6",
-    "rimraf": "^6.1.4",
+    "rimraf": "^6.1.5",
     "storybook": "^10.5.10",
     "tailwindcss": "^4.3.5",
     "typescript": "^6.0.3",
