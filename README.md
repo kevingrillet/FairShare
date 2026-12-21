@@ -1,5 +1,7 @@
 # FairShare
 
+[Ouvrir FairShare](https://kevingrillet.github.io/FairShare/)
+
 Qui a avancé les courses ? Combien reste-t-il à rembourser pour le week-end ? FairShare fait les comptes d’un groupe et propose qui rembourse qui, sans inscription.
 
 ## Faire les comptes
