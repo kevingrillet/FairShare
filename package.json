@@ -58,7 +58,7 @@
     "globals": "^17.15.0",
     "jsdom": "^30.0.1",
     "postcss": "^8.5.26",
-    "prettier": "^3.9.6",
+    "prettier": "^3.10.3",
     "rimraf": "^6.1.5",
     "storybook": "^10.5.10",
     "tailwindcss": "^4.3.5",
